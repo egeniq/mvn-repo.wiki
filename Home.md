@@ -15,7 +15,7 @@ Simply add the repository to your build.gradle file:
 Now you can use the artifacts like this:
 
     dependencies {
-        compile 'com.egeniq:android-library:1.0.5'
+        compile 'com.egeniq:android-library:1.0.6'
     }
 
 ## Creating a library
@@ -26,4 +26,4 @@ Now you can use the artifacts like this:
 3. In the __libraryproject/gradle-mvn.gradle__ file, update the version number
 4. From the libraryproject directory, run __'sh gradlew assembleRelease && sh gradlew uploadArchives'__
 5. confirm that the message __'Uploading: libraryproject/version/name.aar to repository remote at file:////path/to/mvn-repo'__ is correct and the command finishes successfully.
-6. From the mvn-repo directiroy, commit and push the changes, then create a PR
+6. From the mvn-repo directory, commit and push the changes, then create a PR
